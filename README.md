@@ -3,9 +3,9 @@
 <p align="center"><b>One skill library. Multiple AI agents.</b></p>
 
 <p align="center">
-  <a href="https://github.com/nuriaykut/yunvari-agent-skills/actions/workflows/ci.yml"><img src="https://github.com/nuriaykut/yunvari-agent-skills/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/nuriaykut/yunvari-agent-skills/releases"><img src="https://img.shields.io/github/v/release/nuriaykut/yunvari-agent-skills?include_prereleases" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/nuriaykut/yunvari-agent-skills" alt="Licence"></a>
+  <a href="https://github.com/YunvariLabs/yunvari-agent-skills/actions/workflows/ci.yml"><img src="https://github.com/YunvariLabs/yunvari-agent-skills/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/YunvariLabs/yunvari-agent-skills/releases"><img src="https://img.shields.io/github/v/release/YunvariLabs/yunvari-agent-skills?include_prereleases" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/YunvariLabs/yunvari-agent-skills" alt="Licence"></a>
 </p>
 
 <p align="center">English · <a href="README.tr.md">Türkçe</a></p>
@@ -19,7 +19,7 @@ A *skill* is a folder with instructions (`SKILL.md`) and, where useful, scripts.
 You need [Python](https://www.python.org/downloads/) 3.9 or newer and Git. Administrator rights are not needed.
 
 ```
-git clone https://github.com/nuriaykut/yunvari-agent-skills
+git clone https://github.com/YunvariLabs/yunvari-agent-skills
 cd yunvari-agent-skills
 ```
 

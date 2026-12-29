@@ -16,7 +16,7 @@ from validate_skill import frontmatter  # noqa: E402
 from yas import PACKAGES, tree, tree_hash  # noqa: E402
 
 VERSION = (ROOT / "VERSION").read_text().strip()
-REPO = "https://github.com/nuriaykut/yunvari-agent-skills"
+REPO = "https://github.com/YunvariLabs/yunvari-agent-skills"
 CHECK, stale = "--check" in sys.argv, []
 
 
