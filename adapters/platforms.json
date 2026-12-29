@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "verified_on": "2026-12-29",
+  "platforms": {
+    "claude-code": {
+      "name": "Claude Code",
+      "tier": 1,
+      "docs": "https://code.claude.com/docs/en/skills",
+      "user_dir": "~/.claude/skills",
+      "project_dir": ".claude/skills",
+      "detect_paths": [
+        "~/.claude"
+      ],
+      "detect_commands": [
+        "claude"
+      ],
+      "rules_file": "CLAUDE.md",
+      "notes": "Does not document ~/.agents/skills, so it always gets its own directory."
+    },
+    "codex": {
+      "name": "OpenAI Codex",
+      "tier": 1,
+      "docs": "https://developers.openai.com/codex/skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.codex"
+      ],
+      "detect_commands": [
+        "codex"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "Invoke with $skill-name or /skills."
+    },
+    "antigravity": {
+      "name": "Google Antigravity",
+      "tier": 1,
+      "docs": "https://antigravity.google/docs/skills/",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.gemini/config",
+        "~/.gemini/antigravity",
+        "~/.gemini/antigravity-cli"
+      ],
+      "detect_commands": [
+        "antigravity",
+        "agy"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "Also reads ~/.gemini/config/skills, which takes precedence. The shared directory is used to avoid installing the same skill twice."
+    },
+    "copilot": {
+      "name": "GitHub Copilot / VS Code",
+      "tier": 2,
+      "docs": "https://code.visualstudio.com/docs/copilot/customization/agent-skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.copilot"
+      ],
+      "detect_commands": [
+        "copilot"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "Some modes also read ~/.claude/skills; if both directories are installed a skill can be listed twice."
+    },
+    "gemini-cli": {
+      "name": "Gemini CLI",
+      "tier": 2,
+      "docs": "https://geminicli.com/docs/cli/skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [],
+      "detect_commands": [
+        "gemini"
+      ],
+      "rules_file": "GEMINI.md",
+      "notes": "Its documentation states it was replaced by Antigravity CLI on 2026-06-18."
+    },
+    "opencode": {
+      "name": "OpenCode",
+      "tier": 2,
+      "docs": "https://opencode.ai/docs/skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.config/opencode"
+      ],
+      "detect_commands": [
+        "opencode"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "Also reads ~/.claude/skills; if both directories are installed a skill can be listed twice."
+    },
+    "windsurf": {
+      "name": "Windsurf / Devin Desktop",
+      "tier": 2,
+      "docs": "https://docs.devin.ai/desktop/cascade/skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.codeium/windsurf",
+        "~/.config/devin"
+      ],
+      "detect_commands": [
+        "windsurf"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "The Windsurf documentation now redirects to Devin Desktop."
+    },
+    "roo-code": {
+      "name": "Roo Code",
+      "tier": 2,
+      "docs": "https://roocodeinc.github.io/Roo-Code/features/skills",
+      "user_dir": "~/.agents/skills",
+      "project_dir": ".agents/skills",
+      "detect_paths": [
+        "~/.roo"
+      ],
+      "detect_commands": [],
+      "rules_file": "AGENTS.md",
+      "notes": "Rules file not confirmed on the skills page."
+    },
+    "cursor": {
+      "name": "Cursor",
+      "tier": 2,
+      "docs": "https://cursor.com/docs/context/skills",
+      "user_dir": null,
+      "project_dir": ".cursor/skills",
+      "detect_paths": [
+        "~/.cursor"
+      ],
+      "detect_commands": [
+        "cursor"
+      ],
+      "rules_file": "AGENTS.md",
+      "notes": "Only the project directory could be confirmed in the current documentation, so user-level installation is refused."
+    }
+  }
+}
