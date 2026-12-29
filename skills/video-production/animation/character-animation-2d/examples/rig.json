@@ -1,0 +1,100 @@
+{
+ "canvas": [
+  640,
+  640
+ ],
+ "parts": [
+  {
+   "name": "torso",
+   "image": "torso.png",
+   "at": [
+    220,
+    340
+   ],
+   "pivot": [
+    320,
+    590
+   ],
+   "z": 1
+  },
+  {
+   "name": "arm_l",
+   "image": "arm.png",
+   "at": [
+    190,
+    360
+   ],
+   "pivot": [
+    222,
+    385
+   ],
+   "z": 0,
+   "parent": "torso"
+  },
+  {
+   "name": "arm_r",
+   "image": "arm.png",
+   "at": [
+    386,
+    360
+   ],
+   "pivot": [
+    418,
+    385
+   ],
+   "z": 2,
+   "parent": "torso"
+  },
+  {
+   "name": "head",
+   "image": "head.png",
+   "at": [
+    190,
+    130
+   ],
+   "pivot": [
+    320,
+    350
+   ],
+   "z": 3,
+   "parent": "torso"
+  },
+  {
+   "name": "eyes",
+   "at": [
+    250,
+    210
+   ],
+   "pivot": [
+    320,
+    235
+   ],
+   "z": 4,
+   "parent": "head",
+   "images": {
+    "open": "eyes_open.png",
+    "closed": "eyes_closed.png"
+   }
+  },
+  {
+   "name": "mouth",
+   "at": [
+    275,
+    275
+   ],
+   "pivot": [
+    320,
+    317
+   ],
+   "z": 4,
+   "parent": "head",
+   "images": {
+    "rest": "mouth_rest.png",
+    "M": "mouth_M.png",
+    "E": "mouth_E.png",
+    "A": "mouth_A.png",
+    "O": "mouth_O.png"
+   }
+  }
+ ]
+}
