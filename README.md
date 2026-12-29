@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/logo.svg" alt="Yunvari Agent Skills" width="560"></p>
 
+<h1 align="center">Agent Skills for Claude Code, Codex, Antigravity and other AI coding agents</h1>
+
 <p align="center"><b>One skill library. Multiple AI agents.</b></p>
 
 <p align="center">
@@ -10,12 +12,25 @@
 
 <p align="center">English · <a href="README.tr.md">Türkçe</a></p>
 
-Universal open-source Agent Skills library for Claude Code, OpenAI Codex, Google Antigravity and other AI coding agents. Modular, portable and reusable skills for video production, mobile development, web development and software engineering.
+**53 free, ready-to-use skills** that teach your AI coding agent how to do real work: edit video with FFmpeg, build and release Flutter and Android apps, write Laravel, React and MySQL code, review pull requests, find bugs and fix security problems. Open source, no paid API, scripts tested on Windows, Linux and macOS.
+
+[Install](#quick-start) · [All skills](#skills) · [Compatibility](#compatibility) · [Contribute](#contributing)
 
 A *skill* is a folder with instructions (`SKILL.md`) and, where useful, scripts. Your agent loads it by itself when a task fits. All skills follow the open [Agent Skills specification](https://agentskills.io/specification).
 
 ## Quick start
 
+### Claude Code: one command per package
+Type the line of the package you want in Claude Code (2.1.275 or newer):
+```
+/plugin install yunvari-common --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-video --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-mobile --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-web --marketplace YunvariLabs/yunvari-agent-skills
+```
+Use either this or the installer below for Claude Code, not both; otherwise every skill appears twice.
+
+### Every agent: the installer
 You need [Python](https://www.python.org/downloads/) 3.9 or newer and Git. Administrator rights are not needed.
 
 ```
@@ -190,7 +205,14 @@ Original skills and tools: [MIT](LICENSE). Skills by other authors keep their ow
 
 ## Contributing
 
-New skills, fixes and test results from other tools and systems are welcome: [CONTRIBUTING.md](CONTRIBUTING.md).
+Every kind of help counts, also without code:
+
+- **Try it in your agent.** Codex, Antigravity, Gemini CLI, Copilot, OpenCode or Cursor: tell us what worked in an [issue](https://github.com/YunvariLabs/yunvari-agent-skills/issues).
+- **Pick a small task** marked [good first issue](https://github.com/YunvariLabs/yunvari-agent-skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- **Suggest or write a skill**: [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Ask or share** in [Discussions](https://github.com/YunvariLabs/yunvari-agent-skills/discussions).
+
+If a skill saved you time, a ⭐ helps other people find the library.
 
 ## Roadmap
 

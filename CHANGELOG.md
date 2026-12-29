@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Semantic Versioning](https://semver.org).
 
+## [Unreleased]
+
+### Added
+- Installation as Claude Code plugins, one per package: `/plugin install yunvari-web --marketplace YunvariLabs/yunvari-agent-skills`.
+
 ## [0.1.0] - 2026-12-29
 
 First public preview.

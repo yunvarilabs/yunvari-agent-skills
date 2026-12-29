@@ -1,0 +1,110 @@
+{
+  "name": "yunvari-labs",
+  "owner": {
+    "name": "Yunvari Labs",
+    "url": "https://github.com/YunvariLabs"
+  },
+  "metadata": {
+    "description": "Agent Skills for video, mobile, web and general software work",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "yunvari-common",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "license": "MIT AND Apache-2.0",
+      "description": "Common skills: debugging, dependency-management, git-workflow, performance-profiling, playwright-cli, ponytail, reviewing-code, security-hardening, skill-authoring, software-architecture, technical-documentation, testing-strategy",
+      "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "skills": [
+        "./skills/common/debugging",
+        "./skills/common/dependency-management",
+        "./skills/common/git-workflow",
+        "./skills/common/performance-profiling",
+        "./skills/common/playwright-cli",
+        "./skills/common/ponytail",
+        "./skills/common/reviewing-code",
+        "./skills/common/security-hardening",
+        "./skills/common/skill-authoring",
+        "./skills/common/software-architecture",
+        "./skills/common/technical-documentation",
+        "./skills/common/testing-strategy"
+      ]
+    },
+    {
+      "name": "yunvari-video",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "license": "MIT AND Apache-2.0",
+      "description": "Video Production skills: character-animation-2d, audio-mixing, ffmpeg-skill, shorts-optimization, speech-transcription, subtitle-sync, turkish-storytelling, video-localization, video-production-workflow, video-quality-control, youtube-packaging, ai-character-sheet-generator, ai-cinematic-video-director, ai-storyboard-to-video, character-consistency, cinematic-camera-motion, image-edit, image-grid-splitter",
+      "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "skills": [
+        "./skills/video-production/animation/character-animation-2d",
+        "./skills/video-production/core/audio-mixing",
+        "./skills/video-production/core/ffmpeg-skill",
+        "./skills/video-production/core/shorts-optimization",
+        "./skills/video-production/core/speech-transcription",
+        "./skills/video-production/core/subtitle-sync",
+        "./skills/video-production/core/turkish-storytelling",
+        "./skills/video-production/core/video-localization",
+        "./skills/video-production/core/video-production-workflow",
+        "./skills/video-production/core/video-quality-control",
+        "./skills/video-production/core/youtube-packaging",
+        "./skills/video-production/photoreal/ai-character-sheet-generator",
+        "./skills/video-production/photoreal/ai-cinematic-video-director",
+        "./skills/video-production/photoreal/ai-storyboard-to-video",
+        "./skills/video-production/photoreal/character-consistency",
+        "./skills/video-production/photoreal/cinematic-camera-motion",
+        "./skills/video-production/photoreal/image-edit",
+        "./skills/video-production/photoreal/image-grid-splitter"
+      ]
+    },
+    {
+      "name": "yunvari-mobile",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "license": "MIT AND Apache-2.0",
+      "description": "Mobile Development skills: admob-integration, android-native-kotlin, android-release-readiness, app-size-performance, firebase-integration, flutter-development, flutter-testing, mobile-localization, mobile-privacy-data-safety, mobile-ui-ux, offline-first-data",
+      "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "skills": [
+        "./skills/mobile-development/admob-integration",
+        "./skills/mobile-development/android-native-kotlin",
+        "./skills/mobile-development/android-release-readiness",
+        "./skills/mobile-development/app-size-performance",
+        "./skills/mobile-development/firebase-integration",
+        "./skills/mobile-development/flutter-development",
+        "./skills/mobile-development/flutter-testing",
+        "./skills/mobile-development/mobile-localization",
+        "./skills/mobile-development/mobile-privacy-data-safety",
+        "./skills/mobile-development/mobile-ui-ux",
+        "./skills/mobile-development/offline-first-data"
+      ]
+    },
+    {
+      "name": "yunvari-web",
+      "source": "./",
+      "strict": false,
+      "version": "0.1.0",
+      "license": "MIT AND Apache-2.0",
+      "description": "Web Development skills: frontend-design, frontend-engineering, laravel-development, mysql-database-design, react-development, rest-api-design, technical-seo, web-accessibility, web-authentication, web-ci-cd, web-performance, web-security",
+      "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "skills": [
+        "./skills/web-development/frontend-design",
+        "./skills/web-development/frontend-engineering",
+        "./skills/web-development/laravel-development",
+        "./skills/web-development/mysql-database-design",
+        "./skills/web-development/react-development",
+        "./skills/web-development/rest-api-design",
+        "./skills/web-development/technical-seo",
+        "./skills/web-development/web-accessibility",
+        "./skills/web-development/web-authentication",
+        "./skills/web-development/web-ci-cd",
+        "./skills/web-development/web-performance",
+        "./skills/web-development/web-security"
+      ]
+    }
+  ]
+}

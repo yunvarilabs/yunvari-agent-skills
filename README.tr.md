@@ -1,15 +1,30 @@
 <p align="center"><img src="assets/logo.svg" alt="Yunvari Agent Skills" width="560"></p>
 
+<h1 align="center">Claude Code, Codex, Antigravity ve diğer yapay zekâ araçları için Agent Skills</h1>
+
 <p align="center"><b>One skill library. Multiple AI agents.</b><br>Tek beceri kütüphanesi, birçok yapay zekâ aracı.</p>
 
 <p align="center"><a href="README.md">English</a> · Türkçe</p>
 
-Claude Code, OpenAI Codex, Google Antigravity ve diğer yapay zekâ yazılım araçları için açık kaynaklı beceri (skill) kütüphanesi: video üretimi, mobil uygulama, web ve genel yazılım geliştirme.
+Yapay zekâ aracına gerçek iş yapmayı öğreten **53 ücretsiz, hazır skill**: FFmpeg ile video düzenleme, Flutter ve Android uygulaması geliştirip yayımlama, Laravel, React ve MySQL, kod inceleme, hata bulma ve güvenlik. Açık kaynak, ücretli API istemez; Windows, Linux ve macOS'ta test edilmiş betikler.
+
+[Kur](#hızlı-kurulum) · [Bütün skill'ler](#skill-listesi) · [Katkı ver](#katkı)
 
 *Skill*, içinde talimat (`SKILL.md`) ve gerekiyorsa betik bulunan bir klasördür. Yapay zekâ aracı, iş uygun olduğunda onu kendisi açar. Bütün skill'ler açık [Agent Skills standardına](https://agentskills.io/specification) uyar. Talimatlar İngilizcedir; araçla Türkçe konuşabilirsin.
 
 ## Hızlı kurulum
 
+### Claude Code: paket başına tek komut
+İstediğin paketin satırını Claude Code'a (2.1.275 veya yenisi) yaz:
+```
+/plugin install yunvari-common --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-video --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-mobile --marketplace YunvariLabs/yunvari-agent-skills
+/plugin install yunvari-web --marketplace YunvariLabs/yunvari-agent-skills
+```
+Claude Code için ya bunu ya da aşağıdaki kurulum aracını kullan; ikisi birden kurulursa skill'ler çift görünür.
+
+### Bütün araçlar: kurulum aracı
 [Python](https://www.python.org/downloads/) 3.9 veya üstü ve Git gerekir. Yönetici yetkisi gerekmez.
 
 ```
@@ -178,4 +193,15 @@ Güvenlik: [SECURITY.md](SECURITY.md). Özgün skill'ler ve araçlar [MIT](LICEN
 **Geliştirici ve bakımcı:** Nuri Aykut, [@nuriaykut-commits](https://github.com/nuriaykut-commits)
 **Marka:** Yunvari Labs, [@YunvariLabs](https://github.com/YunvariLabs)
 
-Katkı: [CONTRIBUTING.md](CONTRIBUTING.md). Yol haritası: Codex ve Antigravity'de gerçek denemeler, Cursor için kullanıcı düzeyi, video paketi örnekleri; üç ana araç ve üç işletim sistemi doğrulanınca 1.0.0.
+## Katkı
+
+Kod yazmadan da katkı verebilirsin; Türkçe yazman yeterli.
+
+- **Kendi aracında dene** (Codex, Antigravity, Gemini CLI, Copilot, Cursor) ve sonucu [bildir](https://github.com/YunvariLabs/yunvari-agent-skills/issues).
+- **Kolay bir iş seç**: [good first issue](https://github.com/YunvariLabs/yunvari-agent-skills/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- **Skill öner veya yaz**: [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Soru sor**: [Discussions](https://github.com/YunvariLabs/yunvari-agent-skills/discussions).
+
+Bir skill işine yaradıysa ⭐ vermen başkalarının kütüphaneyi bulmasını sağlar.
+
+Yol haritası: Codex ve Antigravity'de gerçek denemeler, Cursor için kullanıcı düzeyi, video paketi örnekleri; üç ana araç ve üç işletim sistemi doğrulanınca 1.0.0.

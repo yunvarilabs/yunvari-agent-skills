@@ -77,6 +77,12 @@ def main():
     write("manifest.json", dumps({"schema": 1, "name": "yunvari-agent-skills", "version": VERSION, "repository": REPO, "license": "MIT",
                                   "counts": {"total": len(skills), "original": sum(s["origin"] == "original" for s in skills),
                                              "third_party": len(third)}, "skills": skills}))
+    write(".claude-plugin/marketplace.json", dumps({
+        "name": "yunvari-labs", "owner": {"name": "Yunvari Labs", "url": REPO.rsplit("/", 1)[0]},
+        "metadata": {"description": "Agent Skills for video, mobile, web and general software work", "version": VERSION},
+        "plugins": [{"name": "yunvari-" + p.split("-")[0], "source": "./", "strict": False, "version": VERSION, "license": "MIT AND Apache-2.0",
+                     "description": f"{title} skills: " + ", ".join(s["name"] for s in skills if s["package"] == p), "homepage": REPO,
+                     "skills": [f"./{s['path']}" for s in skills if s["package"] == p]} for p, title in PACKAGES.items()]}))
     write("skills-lock.json", dumps({"schema": 1, "library_version": VERSION, "hash": "sha256 over sorted 'path:sha256' lines, text files with LF",
                                      "skills": dict(sorted(lock.items()))}))
     n = ["# Third-party notices", "", "These skills were written by other people. Their licence text stays inside each skill folder. "
