@@ -10,7 +10,7 @@ Dosyada araçlar, skill'ler ve proje klasörleri yazar. Bunu yedeklerinle birlik
 
 ## Sonra: geri yükle
 1. Git, Python ve kullandığın yapay zekâ araçlarını kur. Her aracı bir kez aç, giriş yap.
-2. Kütüphaneyi indir. Eski sürümün aynısı için: `git clone --branch v0.1.0 https://github.com/YunvariLabs/yunvari-agent-skills`
+2. Kütüphaneyi indir. Eski sürümün aynısı için: `git clone --branch v0.1.0 https://github.com/nuriaykut/yunvari-agent-skills`
 3. Proje klasörlerini kendi yedeğinden yerine koy.
 4. Önizle: `./restore.ps1 --profile kurulum.json --dry-run`
 5. Yükle: `./restore.ps1 --profile kurulum.json --report rapor.md`

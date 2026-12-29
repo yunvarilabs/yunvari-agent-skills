@@ -12,7 +12,7 @@ You can extend it by hand; [`templates/restore/profile.example.json`](../../temp
 
 ## After: rebuild it
 1. Install Git, Python and your AI agents. Start each agent once and sign in.
-2. Clone the library. For the same version as before: `git clone --branch v0.1.0 https://github.com/YunvariLabs/yunvari-agent-skills`
+2. Clone the library. For the same version as before: `git clone --branch v0.1.0 https://github.com/nuriaykut/yunvari-agent-skills`
 3. Copy your project folders back from their own backup.
 4. Preview: `./restore.sh --profile my-setup.json --dry-run`
 5. Restore: `./restore.sh --profile my-setup.json --report report.md`

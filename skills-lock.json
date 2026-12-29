@@ -5,7 +5,7 @@
   "skills": {
     "admob-integration": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "89057ff5629edb8e527081729c89736d15c5b06984f22863259931feee7ad003"
@@ -33,63 +33,63 @@
     },
     "android-native-kotlin": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "566af46905a0341d5040f2725937308d053237c788065b0a4800186cebb60def"
     },
     "android-release-readiness": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "e655d156ac11bf38f083fbaf2abaef6a5caaaba4fe805c32247dc5a51e461bfa"
     },
     "app-size-performance": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "7a1db1a0c0e96c2f2f0d2a30ef4c870aad99115cd43445c5699ac87ac7140768"
     },
     "audio-mixing": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "4a6a2e546a5b57b2762088b3d16f86feb216976fe903bc208a6133291c1e31bb"
     },
     "character-animation-2d": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "972cc02db589c0eefe20a565c4c7e3775a669facc8203cda3721b68aae1cac9f"
     },
     "character-consistency": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "a9e839f0d6410689e69d4a51569d9fa3792bf25e9589bf2fbcb97478435e69a8"
     },
     "cinematic-camera-motion": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "e5cb54c06394f76114b5fe4bdc85a0f695ba48b6f9a89858961f23ec45d561c9"
     },
     "debugging": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "1bb6e0339f52f8b584d1ce8d09c33685ace5692b7df23d5c7697165c4778510b"
     },
     "dependency-management": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "383081ead5d8f7d908d17bdba8b177d2d8b78bfe24255b780d0e3655ef78aebf"
@@ -103,21 +103,21 @@
     },
     "firebase-integration": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "88e96b6622639d431b2ca4403de934e8296e4266b50d8492aefad915fa7ef1a9"
     },
     "flutter-development": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "68e430b22f3788a0c571216df92c5fe4243c0c78aa0e168c7bf9579d149f16dd"
     },
     "flutter-testing": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "7bc9d686c4ff219112a57cc7ab869a8538039ea9d00596b06a6d9c5aeaea2a28"
@@ -131,14 +131,14 @@
     },
     "frontend-engineering": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "e512c31024646f43bed6795bb3ddf77e9084dfd32a000fa1e16ebc59f7172c6f"
     },
     "git-workflow": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "9981849eb6576cdf67071b44e46e919483ec11386e637bb2bfe7306ad14e3ece"
@@ -152,56 +152,56 @@
     },
     "image-grid-splitter": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "3d9da99f7772a4a6bf90cb9faf12502f2c2a0a95b73a57e46c150d00c0acd2ac"
     },
     "laravel-development": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "bbaff49d46a663e4ffa56dab3dd95adf34f0a820681715d37bdbe55f63c67a0a"
     },
     "mobile-localization": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "03dfabbebbf0749d9df89807d533b66a3ecbb59533dc2a93431fec17b31ddfae"
     },
     "mobile-privacy-data-safety": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "46717d5486a32dd3dff77700bc72ced00644f8c1409d7a17a211cccf0018b7b0"
     },
     "mobile-ui-ux": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "bd6f14656dd11b73ecc9358d78b27313a34beb9a517906a8c9494738ebd3e554"
     },
     "mysql-database-design": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "966605e1534ab1486e0c723dc4783fe937a725c2bd769ae2058ad1d306fd37af"
     },
     "offline-first-data": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "1bb284175476a884c633781278d4ee3b96269f1857e3065965e37e245f00dea5"
     },
     "performance-profiling": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "1b43f02089fe826285b7bbe0a962a7baf0e82a01f5482f8862714b068e0d28fe"
@@ -222,154 +222,154 @@
     },
     "react-development": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "c95b1472a045077c28086efb3f9437d75ed587c59973df64a1e49ffdc70c3e58"
     },
     "rest-api-design": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "feff9660e142c722f65ed792856ab6c8348d2a5d9f91410f373a88ffdaad1c3c"
     },
     "reviewing-code": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "467d74b1ad5ebff1d35612204efdc4c8f7c757090e48ade119b053ea97394911"
     },
     "security-hardening": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "b70f43a56b186e027485df4ff449a8053c252d7bd912470f0b3e39ed2777ab81"
     },
     "shorts-optimization": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "2c06702298ccce4b5b36ddf2df10a227d7c3c60b200bf9736b9bc295b92162ff"
     },
     "skill-authoring": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "54163b3c9b31ea253098432f1e7f5605924eb22c675034d813e2326b5e0c2731"
     },
     "software-architecture": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "ac79e0c1f5b5d4502003398aaccd65103bd80b341c789f3a8d20313740fef82a"
     },
     "speech-transcription": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "a60e99ca41ef30dfee80df06f540b96467e536e9921b1d784519a4f2c1fd61f8"
     },
     "subtitle-sync": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "97a12b7c7c6ced10ec05e5efa8d5855533b9c59e8ef83e69d2d6b362aff67def"
     },
     "technical-documentation": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "e51b5b7481f7b2639566fd858a5c3f8ddb1c337e700d92d001b1262067d8f680"
     },
     "technical-seo": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "0e024c1910a8899a6b5d49065fffeca9d25041d2d2f1ddfeb3aeaa7eb27b7e8d"
     },
     "testing-strategy": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "76bce774bc15894e28fcf8dac375c50b66b60196bd567b92184569f2eda101cd"
     },
     "turkish-storytelling": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "96a24572c46211a4b4ffe46502613c8273807fd147444110b428f458c8678d6c"
     },
     "video-localization": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "9a5b2c37662d8c680cd0b558f495ecaad81ad83f5204851f4c77f3bd0d22f118"
     },
     "video-production-workflow": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "ee04b8ce3297d19820b92e11c986222a98ff15e467bf88613178650af360be97"
     },
     "video-quality-control": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "f0c380d7f027438be9cb61c8be454c3c62b7c62efd857817a2d1df287931cb8e"
     },
     "web-accessibility": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "2467dfb15011a5775fa752a7c9a4b7f48dd45c860001918549bcac448ca0ab52"
     },
     "web-authentication": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "a22eaa5306051b261c91a0aa1cb5afde945b4395163d122ffe302925b52f96b0"
     },
     "web-ci-cd": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "758d1a86d6c50c5e48fdc9bfd3619bb5a22c9a29ca71d8319f23156817efd820"
     },
     "web-performance": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "39a83b4f4c31d10f20b25fb7ffec9690380aa951f3b97b3c0514688ada32adb9"
     },
     "web-security": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "947c71a9cd09c89ca38512b90fd6da2bcf28e94a91f67b9e64eba7bdea9c5c56"
     },
     "youtube-packaging": {
       "version": "0.1.0",
-      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "source": "https://github.com/nuriaykut/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
       "sha256": "12553f427afb41d9b8871ad0fe3a97cb5cadb439ef8bf40ba8b2d45c8dab4518"

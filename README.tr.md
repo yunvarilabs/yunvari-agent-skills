@@ -13,7 +13,7 @@ Claude Code, OpenAI Codex, Google Antigravity ve diğer yapay zekâ yazılım ar
 [Python](https://www.python.org/downloads/) 3.9 veya üstü ve Git gerekir. Yönetici yetkisi gerekmez.
 
 ```
-git clone https://github.com/YunvariLabs/yunvari-agent-skills
+git clone https://github.com/nuriaykut/yunvari-agent-skills
 cd yunvari-agent-skills
 ```
 
