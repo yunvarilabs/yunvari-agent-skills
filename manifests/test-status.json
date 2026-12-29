@@ -20,64 +20,64 @@
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "cinematic-camera-motion": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "character-animation-2d": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "audio-mixing": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "subtitle-sync": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "video-quality-control": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "shorts-optimization": {
       "tests": "automatic tests with generated material",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "speech-transcription": {
       "tests": "script comparison: automatic; model run by hand on Windows",
       "os": {
         "windows": "tested",
-        "linux": "comparison only, CI",
-        "macos": "comparison only, CI"
+        "linux": "comparison only, tested in CI",
+        "macos": "comparison only, tested in CI"
       }
     },
     "character-consistency": {
@@ -92,40 +92,40 @@
       "tests": "automatic tests",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "mobile-localization": {
       "tests": "automatic tests",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "technical-seo": {
       "tests": "automatic tests",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "security-hardening": {
       "tests": "automatic tests",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     },
     "skill-authoring": {
       "tests": "automatic tests",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       }
     }
   },

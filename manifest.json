@@ -192,8 +192,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests"
     },
@@ -216,8 +216,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests"
     },
@@ -309,8 +309,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -334,8 +334,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -386,8 +386,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -413,8 +413,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "comparison only, CI",
-        "macos": "comparison only, CI"
+        "linux": "comparison only, tested in CI",
+        "macos": "comparison only, tested in CI"
       },
       "tests": "script comparison: automatic; model run by hand on Windows"
     },
@@ -439,8 +439,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -536,8 +536,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -677,8 +677,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -729,8 +729,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests with generated material"
     },
@@ -797,8 +797,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests"
     },
@@ -909,8 +909,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests"
     },
@@ -1131,8 +1131,8 @@
       "platforms": "see adapters/platforms.json",
       "os": {
         "windows": "tested",
-        "linux": "CI",
-        "macos": "CI"
+        "linux": "tested in CI",
+        "macos": "tested in CI"
       },
       "tests": "automatic tests"
     },
