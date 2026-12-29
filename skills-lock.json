@@ -260,7 +260,7 @@
       "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
       "commit": null,
       "license": "MIT",
-      "sha256": "54163b3c9b31ea253098432f1e7f5605924eb22c675034d813e2326b5e0c2731"
+      "sha256": "eb6b7da6cb337ce09bea6203ec16f3bd565d4362b461db0504ca78f2bb431029"
     },
     "software-architecture": {
       "version": "0.1.0",

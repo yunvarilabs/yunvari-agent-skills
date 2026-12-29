@@ -25,13 +25,25 @@ def frontmatter(text):
     except ImportError:
         pass
     d, parent = {}, None
-    for line in m[1].splitlines():
+    lines = m[1].splitlines()
+    while lines:
+        line = lines.pop(0)
         if not line.strip() or line.lstrip().startswith("#"):
             continue
         k = re.match(r"(\s*)([\w-]+):(?:\s+(.*))?$", line)
         if not k:
             return {}, m[2], f"cannot read this line without PyYAML: {line.strip()[:60]}"
         v = (k[3] or "").strip()
+        if re.fullmatch(r"[>|]-?", v):  # block text: ">" joins its lines, "|" keeps them
+            block = []
+            while lines and (not lines[0].strip() or len(lines[0]) - len(lines[0].lstrip()) > len(k[1])):
+                block.append(lines.pop(0).strip())
+            text = "\n".join(block).strip("\n")
+            if v[0] == ">":
+                text = re.sub(r"\n+", lambda n: " " if len(n[0]) == 1 else n[0][1:], text)
+            v = text + ("\n" if lines and not v.endswith("-") else "")
+            (d[parent] if k[1] and isinstance(d.get(parent), dict) else d)[k[2]] = v
+            continue
         if v[:1] in "\"'" and v[:1]:
             if len(v) < 2 or v[-1] != v[0]:
                 return {}, m[2], f"unclosed quote: {k[2]}"

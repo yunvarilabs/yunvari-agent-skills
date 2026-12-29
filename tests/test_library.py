@@ -30,10 +30,10 @@ class Library(unittest.TestCase):
             self.skipTest("PyYAML is not installed")
         code = ("import sys,json;sys.modules['yaml']=None;sys.path.insert(0,sys.argv[1]);import validate_skill as v;"
                 "print(json.dumps([v.frontmatter(open(f,encoding='utf-8').read())[0] for f in sys.argv[2:]]))")
-        own = [s / "SKILL.md" for s in SKILLS if s.name not in THIRD]
-        out = subprocess.run([sys.executable, "-B", "-c", code, str(ROOT / "skills/common/skill-authoring/scripts"), *map(str, own)],
+        files = [s / "SKILL.md" for s in SKILLS]
+        out = subprocess.run([sys.executable, "-B", "-c", code, str(ROOT / "skills/common/skill-authoring/scripts"), *map(str, files)],
                              capture_output=True, text=True, check=True).stdout
-        self.assertEqual(json.loads(out), [validate_skill.frontmatter(f.read_text("utf-8"))[0] for f in own])
+        self.assertEqual(json.loads(out), [validate_skill.frontmatter(f.read_text("utf-8"))[0] for f in files])
 
     def test_validator_finds_errors(self):
         import tempfile
