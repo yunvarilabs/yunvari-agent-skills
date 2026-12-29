@@ -1,0 +1,1252 @@
+{
+  "schema": 1,
+  "name": "yunvari-agent-skills",
+  "version": "0.1.0",
+  "repository": "https://github.com/YunvariLabs/yunvari-agent-skills",
+  "license": "MIT",
+  "counts": {
+    "total": 53,
+    "original": 45,
+    "third_party": 8
+  },
+  "skills": [
+    {
+      "name": "debugging",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/debugging",
+      "version": "0.1.0",
+      "description": "Finds the root cause of a bug by reproducing it, narrowing it down and proving the cause before changing code. Use when something fails, crashes, gives a wrong result, works only sometimes, or when a previous fix did not help.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "git"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "dependency-management",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/dependency-management",
+      "version": "0.1.0",
+      "description": "Chooses, updates, audits and removes third-party packages safely - need, maintenance, licence, size, lock files and known vulnerabilities. Use before adding a package, when updating dependencies, after a security advisory, or when a build breaks because of versions.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "git-workflow",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/git-workflow",
+      "version": "0.1.0",
+      "description": "Keeps Git history readable and safe - branches, small commits, clear messages, conflicts, undoing mistakes, tags and releases. Use when committing, splitting work into commits, resolving a merge conflict, recovering lost work, or preparing a release.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "git"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "performance-profiling",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/performance-profiling",
+      "version": "0.1.0",
+      "description": "Makes slow code, pages, queries or builds faster by measuring first, fixing the largest cost and proving the gain. Use when something is slow, uses too much memory or battery, times out, or when asked to optimise.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "playwright-cli",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/playwright-cli",
+      "version": "0.1.27",
+      "description": "Automate browser interactions, test web pages and work with Playwright tests.",
+      "origin": "third-party",
+      "author": "Microsoft",
+      "license": "Apache-2.0",
+      "source": "https://github.com/microsoft/playwright-cli",
+      "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+      "modified": false,
+      "requires": [
+        "node"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "ponytail",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/ponytail",
+      "version": "c018488",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra.\n",
+      "origin": "third-party",
+      "author": "DietrichGebert",
+      "license": "MIT",
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "modified": false,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "reviewing-code",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/reviewing-code",
+      "version": "0.1.0",
+      "description": "Reviews a change for real defects and for clean, simple code, and reports findings by severity with a concrete failure for each. Use when asked to review code, a diff, a branch or a pull request, to check code quality, or before merging.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "git"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "security-hardening",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/security-hardening",
+      "version": "0.1.0",
+      "description": "Finds and fixes security problems in an application you are allowed to test - secrets in files and Git history, injection, access control, unsafe defaults and dependencies. Use when hardening an app, before publishing a repository or release, when a secret may have leaked, or when code handles login, uploads, payments or personal data.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "git"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests"
+    },
+    {
+      "name": "skill-authoring",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/skill-authoring",
+      "version": "0.1.0",
+      "description": "Creates, improves and validates Agent Skills (SKILL.md) that work across Claude Code, Codex, Antigravity and other agents. Use when writing a new skill, fixing one that triggers too often or never, or checking a skill folder against the specification.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests"
+    },
+    {
+      "name": "software-architecture",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/software-architecture",
+      "version": "0.1.0",
+      "description": "Designs or simplifies the structure of a system - boundaries, dependencies, data ownership, trade-offs and decision records. Use when starting a project, choosing between approaches, splitting or merging modules, planning a large refactoring, or when the code has become too complex to change.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "technical-documentation",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/technical-documentation",
+      "version": "0.1.0",
+      "description": "Writes and repairs README files, guides, API docs, changelogs and decision records that match the real behaviour. Use when asked to document something, when the docs are outdated, or when a change makes an existing document wrong.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "testing-strategy",
+      "package": "common",
+      "group": null,
+      "path": "skills/common/testing-strategy",
+      "version": "0.1.0",
+      "description": "Decides what to test, at which level, and writes tests that catch real regressions without being brittle. Use when adding tests, choosing between unit, integration and end-to-end tests, fixing flaky tests, or when coverage is high but bugs still slip through.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "character-animation-2d",
+      "package": "video-production",
+      "group": "animation",
+      "path": "skills/video-production/animation/character-animation-2d",
+      "version": "0.1.0",
+      "description": "Animates layered 2D cartoon characters made of transparent PNG parts - joints, lip sync from audio, blinking, breathing and gestures - and checks the rig for errors. Use when a cartoon character should talk, blink, wave or move. Not for photoreal images.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "audio-mixing",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/audio-mixing",
+      "version": "0.1.0",
+      "description": "Mixes speech, music and effects so that speech stays clear, with automatic ducking, loudness normalisation and a true-peak limit, and measures existing audio. Use when music is too loud, sound clips, voice-over needs background music, or loudness must be measured.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/ffmpeg-skill",
+      "version": "5.6.0",
+      "description": "Edits video and sound with one command that checks its own result - cut, join, crossfade, resize, vertical 9:16 that follows a face, captions and subtitle files (from a file or from the speech), text, music, noise and hum removal, loudness, speed, chapters, GIF, thumbnail, smaller files - and turns a talk into a finished short. Use for any request about a video or audio file.",
+      "origin": "third-party",
+      "author": "kajisho5",
+      "license": "MIT",
+      "source": "https://github.com/kajisho5/ffmpeg-skill",
+      "commit": "623946d0c95a5d528abe2e83484ea9c5a111e023",
+      "modified": false,
+      "requires": [
+        "node",
+        "ffmpeg"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "shorts-optimization",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/shorts-optimization",
+      "version": "0.1.0",
+      "description": "Improves and checks vertical short videos for YouTube Shorts, Reels and TikTok - first two seconds, cutting pace, loop, safe area and text. Use when making or checking a Short, or when a long video is to be turned into short clips.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "speech-transcription",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/speech-transcription",
+      "version": "0.1.0",
+      "description": "Transcribes speech locally with word timestamps and compares a voice-over with its script to find missing, extra or misread words. Works offline for Turkish, English and many other languages. Use for transcribing audio or video, checking a synthetic voice against the script, or getting word times for subtitles.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "numpy",
+        "faster-whisper"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "comparison only, CI",
+        "macos": "comparison only, CI"
+      },
+      "tests": "script comparison: automatic; model run by hand on Windows"
+    },
+    {
+      "name": "subtitle-sync",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/subtitle-sync",
+      "version": "0.1.0",
+      "description": "Creates SRT and ASS subtitles from the measured length of voice-over files and checks subtitles for overflow, reading speed, overlap and drift, in horizontal and vertical layouts. Use when asked for subtitles or captions, or when subtitles are out of sync.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "pillow"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "turkish-storytelling",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/turkish-storytelling",
+      "version": "0.1.0",
+      "description": "Writes and repairs natural Turkish scripts, dialogue and voice-over text for comedy, nostalgia, suspense and science fiction. Use for Turkish screenplays, dialogue that sounds artificial, voice-over text or a weak ending. Türkçe senaryo, diyalog ve seslendirme metni için kullan.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "video-localization",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/video-localization",
+      "version": "0.1.0",
+      "description": "Prepares a video for other languages - adapted translation, dubbed voice that fits the original timing, subtitles, titles and on-screen text. Use when a video needs a dub, a second audio track, translated subtitles or multi-language metadata.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "ffmpeg"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "video-production-workflow",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/video-production-workflow",
+      "version": "0.1.0",
+      "description": "Plans and runs a video production from idea to checked file, choosing the right path for photoreal image-based video or 2D cartoon animation. Use when asked to make a whole video, an episode or a short, or when it is unclear which production step comes next.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "ffmpeg"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "video-quality-control",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/video-quality-control",
+      "version": "0.1.0",
+      "description": "Checks a rendered video for technical defects - resolution, frame rate, length, codec, black or frozen frames, black bars, loudness, clipping, silence, missing scenes and subtitle errors. Use after every render, or when asked whether a video is ready to publish.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "youtube-packaging",
+      "package": "video-production",
+      "group": "core",
+      "path": "skills/video-production/core/youtube-packaging",
+      "version": "0.1.0",
+      "description": "Writes titles, thumbnail concepts, descriptions, chapters and tags for YouTube videos as one honest package. Use when asked for a title, thumbnail idea or text, description, tags, chapters, or when the click-through rate is low.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "ai-character-sheet-generator",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/ai-character-sheet-generator",
+      "version": "14f5511",
+      "description": "This skill should be used when the user asks to \"create a character sheet\", \"build a character reference\", \"design a consistent character\", \"generate character angles\", \"lock character appearance\", or mentions character consistency, multi-angle references, or reusable character designs for AI video or image generation.",
+      "origin": "third-party",
+      "author": "Aditya Raj",
+      "license": "MIT",
+      "source": "https://github.com/Adityaraj0421/ai-cinematic-video-director-claude-skill",
+      "commit": "14f551131e0007b6b75479b310d2dfae05289445",
+      "modified": false,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "ai-cinematic-video-director",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/ai-cinematic-video-director",
+      "version": "14f5511",
+      "description": "This skill should be used when the user asks to \"generate an AI video prompt\", \"create a cinematic video prompt\", \"plan AI video scenes\", \"build a character sheet for video\", \"break down a storyboard\", \"animate an image\", \"write a video generation prompt\", or mentions AI filmmaking, video generation workflows, or character consistency across video clips. Provides structured filmmaking methodology for AI video tools.",
+      "origin": "third-party",
+      "author": "Aditya Raj",
+      "license": "MIT",
+      "source": "https://github.com/Adityaraj0421/ai-cinematic-video-director-claude-skill",
+      "commit": "14f551131e0007b6b75479b310d2dfae05289445",
+      "modified": false,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "ai-storyboard-to-video",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/ai-storyboard-to-video",
+      "version": "14f5511",
+      "description": "This skill should be used when the user asks to \"convert a storyboard to video prompts\", \"turn a script into AI video\", \"plan a video sequence\", \"create a shot list\", \"build an AI film timeline\", \"break down a scene for video generation\", or mentions storyboard conversion, shot-by-shot planning, or multi-scene AI video production workflows.",
+      "origin": "third-party",
+      "author": "Aditya Raj",
+      "license": "MIT",
+      "source": "https://github.com/Adityaraj0421/ai-cinematic-video-director-claude-skill",
+      "commit": "14f551131e0007b6b75479b310d2dfae05289445",
+      "modified": false,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "character-consistency",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/character-consistency",
+      "version": "0.1.0",
+      "description": "Compares generated photoreal scene images with character reference images and lists the ones where a face or clothing colour differs. Use when new scene images arrive, or when asked whether a character still looks like the same person.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "not tested",
+        "macos": "not tested"
+      },
+      "tests": "run by hand with real pictures on Windows"
+    },
+    {
+      "name": "cinematic-camera-motion",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/cinematic-camera-motion",
+      "version": "0.1.0",
+      "description": "Turns a still image into a video shot with smooth camera movement - zoom, pan, tilt, Ken Burns, handheld or layered parallax - without jitter or black edges. Use when asked to animate a photo or still, add a slow zoom, a Ken Burns effect or parallax.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "ffmpeg",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "image-edit",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/image-edit",
+      "version": "ba85375",
+      "description": "Edit images with precision — crop, resize, mirror, rotate, trim, and reframe. Use this skill whenever the user asks to crop, resize, trim, mirror, flip, rotate, reframe, or otherwise manipulate an image. Also use for creating square crops, portraits/headshots from full-body images, icon sizes, or any image transformation. Even if the request sounds simple, this skill prevents common pitfalls and ensures correct results on the first try.",
+      "origin": "third-party",
+      "author": "Peter Krueck",
+      "license": "MIT",
+      "source": "https://github.com/peterkrueck/Claude-Code-Development-Kit",
+      "commit": "ba85375181c40580e7b51ed6e273d29dd5f26aec",
+      "modified": true,
+      "requires": [
+        "python",
+        "pillow",
+        "numpy"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "image-grid-splitter",
+      "package": "video-production",
+      "group": "photoreal",
+      "path": "skills/video-production/photoreal/image-grid-splitter",
+      "version": "0.1.0",
+      "description": "Cuts image grids (2x2, 3x3, 4x4) from image generators into single scene images by finding the real cell borders pixel by pixel, and warns about blurry, duplicate or empty cells. Use when asked to split a grid, contact sheet or collage into separate images.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python",
+        "numpy",
+        "opencv"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests with generated material"
+    },
+    {
+      "name": "admob-integration",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/admob-integration",
+      "version": "0.1.0",
+      "description": "Adds AdMob ads to a mobile app without policy violations or a bad experience - test ids, consent, banner, interstitial, native, rewarded and app-open ads, frequency limits and app-ads.txt. Use when adding, changing or debugging ads in an app.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "android-native-kotlin",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/android-native-kotlin",
+      "version": "0.1.0",
+      "description": "Writes and reviews native Android code in Kotlin - lifecycle, coroutines, Compose, permissions, background work, widgets and platform channels - and fixes Gradle problems. Use for native Android apps, for the Android side of a Flutter app, or when a Gradle build fails.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "android-release-readiness",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/android-release-readiness",
+      "version": "0.1.0",
+      "description": "Verifies an Android release before Google Play upload - inspects the APK or AAB for debug flag, signature, versions, permissions, 64-bit and 16 KB support, test ad ids and size, and works through the store checklist. Use when building a release, checking an APK or AAB, or preparing a Play Store submission.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests"
+    },
+    {
+      "name": "app-size-performance",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/app-size-performance",
+      "version": "0.1.0",
+      "description": "Reduces app size, start time, jank, memory and battery use of Flutter and Android apps with measurements. Use when an app is too large, starts slowly, stutters, gets hot, runs out of memory, or shows ANR errors.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "firebase-integration",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/firebase-integration",
+      "version": "0.1.0",
+      "description": "Integrates Firebase into mobile apps safely - setup per build type, Analytics and Crashlytics with consent, Remote Config, Messaging, Auth, Firestore security rules and cost control. Use when adding or debugging Firebase, or writing Firestore rules.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "flutter-development",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/flutter-development",
+      "version": "0.1.0",
+      "description": "Builds and restructures Flutter apps in Dart - project structure, state management, navigation, async code, theming and widget performance. Use when creating or changing a Flutter app, choosing state management, or fixing rebuild, lifecycle or async bugs.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "flutter-testing",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/flutter-testing",
+      "version": "0.1.0",
+      "description": "Writes reliable unit, widget, golden and integration tests for Flutter apps and fixes flaky ones. Use when adding tests to a Flutter project, testing a screen, database or migration, or when flutter test fails or hangs.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "mobile-localization",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/mobile-localization",
+      "version": "0.1.0",
+      "description": "Localizes mobile apps - text extraction, plurals, dates, numbers, right-to-left layouts, store texts - and checks Flutter ARB files for missing keys and wrong placeholders. Use when adding a language, when text is untranslated or cut off, or when ARB files must be checked.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests"
+    },
+    {
+      "name": "mobile-privacy-data-safety",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/mobile-privacy-data-safety",
+      "version": "0.1.0",
+      "description": "Checks what data an app really collects and keeps code, permissions, privacy policy, consent and store data-safety forms consistent. Use before a release, when adding an SDK, permission or analytics, or when filling in the Google Play Data safety form.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "mobile-ui-ux",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/mobile-ui-ux",
+      "version": "0.1.0",
+      "description": "Designs and reviews mobile screens for clarity, reach, all states, accessibility and different screen sizes. Use when designing an app screen, improving usability, checking accessibility with TalkBack or VoiceOver, or adapting to tablets and dark mode.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "offline-first-data",
+      "package": "mobile-development",
+      "group": null,
+      "path": "skills/mobile-development/offline-first-data",
+      "version": "0.1.0",
+      "description": "Designs local databases and offline-first behaviour for mobile apps - schema, migrations, transactions, backup and restore, and optional synchronisation. Use when an app stores data on the device, must work without internet, needs a schema migration, or loses or duplicates data.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "frontend-design",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/frontend-design",
+      "version": "719bc4d",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "origin": "third-party",
+      "author": "Anthropic",
+      "license": "Apache-2.0",
+      "source": "https://github.com/anthropics/skills",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "modified": false,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "see source",
+        "linux": "see source",
+        "macos": "see source"
+      },
+      "tests": "specification and licence check"
+    },
+    {
+      "name": "frontend-engineering",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/frontend-engineering",
+      "version": "0.1.0",
+      "description": "Builds semantic, responsive and maintainable web interfaces with HTML, CSS, JavaScript and TypeScript. Use when writing or fixing page markup, layout, responsive behaviour, forms, browser JavaScript or TypeScript types.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "laravel-development",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/laravel-development",
+      "version": "0.1.0",
+      "description": "Builds and reviews PHP and Laravel applications - routes, validation, Eloquent, authorization, queues, migrations, configuration and tests. Use when working in a Laravel project or writing modern PHP, or when a Laravel page is slow, insecure or untested.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "mysql-database-design",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/mysql-database-design",
+      "version": "0.1.0",
+      "description": "Designs MySQL schemas, writes and optimises SQL, chooses indexes and plans migrations without downtime or data loss. Use when creating tables, when a query is slow, for EXPLAIN output, index decisions, or a risky schema change.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "react-development",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/react-development",
+      "version": "0.1.0",
+      "description": "Builds and reviews React applications - component boundaries, state, effects, data fetching, forms, performance and tests. Use when writing or fixing React or Next.js components, when there are too many re-renders, stale state, hydration errors or effect loops.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "rest-api-design",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/rest-api-design",
+      "version": "0.1.0",
+      "description": "Designs, documents and reviews REST APIs - resources, status codes, errors, pagination, versioning, idempotency and webhooks. Use when creating or changing HTTP endpoints, writing an OpenAPI file, or integrating with another API.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "technical-seo",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/technical-seo",
+      "version": "0.1.0",
+      "description": "Checks and improves how search engines read a website - titles, descriptions, canonical, indexing, sitemaps, structured data, redirects and multi-language pages - with an HTML audit script. Use when pages are not found in search, before launching or moving a site, or for an SEO check.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "python"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      },
+      "tests": "automatic tests"
+    },
+    {
+      "name": "web-accessibility",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/web-accessibility",
+      "version": "0.1.0",
+      "description": "Makes websites usable with keyboard, screen reader, zoom and reduced vision according to WCAG 2.2 AA, and reviews existing pages. Use when asked about accessibility, a11y, WCAG, contrast, focus, ARIA, or when building menus, dialogs, tabs and forms.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "web-authentication",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/web-authentication",
+      "version": "0.1.0",
+      "description": "Implements and reviews login, sessions, tokens, password reset, OAuth/OIDC, passkeys, two-factor login and roles for web applications. Use when building or changing sign-in, sign-up, permissions, JWT or social login, or when users are logged out or see data of others.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "web-ci-cd",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/web-ci-cd",
+      "version": "0.1.0",
+      "description": "Sets up and repairs CI/CD pipelines, mainly GitHub Actions - checks, caching, secrets, preview, deployment and rollback. Use when creating or fixing a workflow, when CI is slow or flaky, or when automating the deployment of a web application.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [
+        "git"
+      ],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "web-performance",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/web-performance",
+      "version": "0.1.0",
+      "description": "Improves loading speed and responsiveness of websites - Core Web Vitals (LCP, INP, CLS), images, fonts, JavaScript, caching and server time. Use when a page loads slowly, PageSpeed or Lighthouse scores are low, or the layout jumps.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    },
+    {
+      "name": "web-security",
+      "package": "web-development",
+      "group": null,
+      "path": "skills/web-development/web-security",
+      "version": "0.1.0",
+      "description": "Protects web applications against common attacks - XSS, CSRF, injection, SSRF, unsafe uploads, headers and CORS mistakes - with concrete fixes and tests. Use when reviewing a website or web app for vulnerabilities, setting security headers, or handling uploads.",
+      "origin": "original",
+      "author": "Yunvari Labs",
+      "license": "MIT",
+      "source": "https://github.com/YunvariLabs/yunvari-agent-skills",
+      "commit": null,
+      "modified": null,
+      "requires": [],
+      "platforms": "see adapters/platforms.json",
+      "os": {
+        "windows": "instructions only",
+        "linux": "instructions only",
+        "macos": "instructions only"
+      },
+      "tests": "specification check"
+    }
+  ]
+}

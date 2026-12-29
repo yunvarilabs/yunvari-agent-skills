@@ -1,0 +1,138 @@
+{
+  "default": {
+    "tests": "specification check",
+    "os": {
+      "windows": "instructions only",
+      "linux": "instructions only",
+      "macos": "instructions only"
+    }
+  },
+  "third_party": {
+    "tests": "specification and licence check",
+    "os": {
+      "windows": "see source",
+      "linux": "see source",
+      "macos": "see source"
+    }
+  },
+  "skills": {
+    "image-grid-splitter": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "cinematic-camera-motion": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "character-animation-2d": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "audio-mixing": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "subtitle-sync": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "video-quality-control": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "shorts-optimization": {
+      "tests": "automatic tests with generated material",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "speech-transcription": {
+      "tests": "script comparison: automatic; model run by hand on Windows",
+      "os": {
+        "windows": "tested",
+        "linux": "comparison only, CI",
+        "macos": "comparison only, CI"
+      }
+    },
+    "character-consistency": {
+      "tests": "run by hand with real pictures on Windows",
+      "os": {
+        "windows": "tested",
+        "linux": "not tested",
+        "macos": "not tested"
+      }
+    },
+    "android-release-readiness": {
+      "tests": "automatic tests",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "mobile-localization": {
+      "tests": "automatic tests",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "technical-seo": {
+      "tests": "automatic tests",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "security-hardening": {
+      "tests": "automatic tests",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    },
+    "skill-authoring": {
+      "tests": "automatic tests",
+      "os": {
+        "windows": "tested",
+        "linux": "CI",
+        "macos": "CI"
+      }
+    }
+  },
+  "agents": {
+    "claude-code": {
+      "discovery": "2026-12-29",
+      "use": "2026-12-29"
+    }
+  }
+}
