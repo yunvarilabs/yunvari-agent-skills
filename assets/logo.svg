@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" role="img" aria-label="Yunvari Agent Skills">
+  <style>
+    .t { font: 700 44px system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #14213d }
+    .s { font: 400 20px system-ui, "Segoe UI", Helvetica, Arial, sans-serif; fill: #5b6475 }
+    .l { stroke: #14213d }
+    @media (prefers-color-scheme: dark) { .t { fill: #f2f4f8 } .s { fill: #a9b2c3 } .l { stroke: #f2f4f8 } }
+  </style>
+  <g fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path class="l" d="M80 124V84"/>
+    <path class="l" d="M80 84L44 46"/>
+    <path class="l" d="M80 84L116 46"/>
+  </g>
+  <circle cx="80" cy="84" r="13" fill="#e76f51"/>
+  <circle cx="42" cy="44" r="13" fill="#2a9d8f"/>
+  <circle cx="118" cy="44" r="13" fill="#e9b949"/>
+  <circle cx="80" cy="126" r="13" fill="#4a7fd6"/>
+  <text class="t" x="164" y="80">Yunvari Agent Skills</text>
+  <text class="s" x="166" y="114">One skill library. Multiple AI agents.</text>
+</svg>
