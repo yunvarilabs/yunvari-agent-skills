@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "library_version": "0.1.0",
+  "library_version": "0.2.0",
   "hash": "sha256 over sorted 'path:sha256' lines, text files with LF",
   "skills": {
     "admob-integration": {

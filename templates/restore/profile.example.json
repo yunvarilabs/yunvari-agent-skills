@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "library": {"name": "yunvari-agent-skills", "version": "0.1.0"},
+  "library": {"name": "yunvari-agent-skills", "version": "0.2.0"},
   "variables": {"PROJECTS": "D:/projects"},
   "installs": [
     {"scope": "user", "agents": ["claude-code", "codex"], "packages": ["common"], "skills": ["technical-seo"]},

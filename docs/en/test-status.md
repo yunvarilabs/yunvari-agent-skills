@@ -1,6 +1,6 @@
 # Test status
 
-Last update: 2026-12-29, version 0.1.0.
+Last update: 2026-12-31, version 0.2.0.
 
 | What | Windows 11 | Ubuntu | macOS |
 |---|---|---|---|
@@ -11,9 +11,11 @@ Last update: 2026-12-29, version 0.1.0.
 | Transcription with a real model | passed, Turkish, `small` | not tested | not tested |
 | Face comparison with real pictures (12 scenes, correct and wrong plan) | passed | not tested | not tested |
 
-"passed in CI" means: run by the workflow in `.github/workflows/ci.yml` on GitHub (Ubuntu with Python 3.10 and 3.13, Windows and macOS with 3.13) on 2026-12-29. On each: 37 passed, 1 skipped (the face check needs a model file). The badge in the README shows the current result.
+"passed in CI" means: run by the workflow in `.github/workflows/ci.yml` on GitHub (Ubuntu with Python 3.10 and 3.13, Windows and macOS with 3.13) on 2026-12-31. On each: 38 passed, 1 skipped (the face check needs a model file). The badge in the README shows the current result.
 
 **Claude Code 2.1.358 on Windows**: with all 53 skills installed in a project, a question about a Play Store release started `android-release-readiness` by itself. Two other questions were answered without loading a skill, and an unrelated one loaded none. This is a small sample, not a measurement.
+
+**Claude Code plugins on Windows**: all four packages were installed in a clean setup and every skill was recognised.
 
 APK/AAB inspection was also run on three real apps (one AAB, two APKs).
 

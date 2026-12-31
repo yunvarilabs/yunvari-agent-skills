@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "yunvari-agent-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": "https://github.com/YunvariLabs/yunvari-agent-skills",
   "license": "MIT",
   "counts": {

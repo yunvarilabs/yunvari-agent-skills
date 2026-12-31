@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Agent Skills for video, mobile, web and general software work",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "yunvari-common",
       "source": "./",
       "strict": false,
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT AND Apache-2.0",
       "description": "Common skills: debugging, dependency-management, git-workflow, performance-profiling, playwright-cli, ponytail, reviewing-code, security-hardening, skill-authoring, software-architecture, technical-documentation, testing-strategy",
       "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
@@ -36,7 +36,7 @@
       "name": "yunvari-video",
       "source": "./",
       "strict": false,
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT AND Apache-2.0",
       "description": "Video Production skills: character-animation-2d, audio-mixing, ffmpeg-skill, shorts-optimization, speech-transcription, subtitle-sync, turkish-storytelling, video-localization, video-production-workflow, video-quality-control, youtube-packaging, ai-character-sheet-generator, ai-cinematic-video-director, ai-storyboard-to-video, character-consistency, cinematic-camera-motion, image-edit, image-grid-splitter",
       "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
@@ -65,7 +65,7 @@
       "name": "yunvari-mobile",
       "source": "./",
       "strict": false,
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT AND Apache-2.0",
       "description": "Mobile Development skills: admob-integration, android-native-kotlin, android-release-readiness, app-size-performance, firebase-integration, flutter-development, flutter-testing, mobile-localization, mobile-privacy-data-safety, mobile-ui-ux, offline-first-data",
       "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",
@@ -87,7 +87,7 @@
       "name": "yunvari-web",
       "source": "./",
       "strict": false,
-      "version": "0.1.0",
+      "version": "0.2.0",
       "license": "MIT AND Apache-2.0",
       "description": "Web Development skills: frontend-design, frontend-engineering, laravel-development, mysql-database-design, react-development, rest-api-design, technical-seo, web-accessibility, web-authentication, web-ci-cd, web-performance, web-security",
       "homepage": "https://github.com/YunvariLabs/yunvari-agent-skills",

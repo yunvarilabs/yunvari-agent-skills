@@ -2,9 +2,10 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Semantic Versioning](https://semver.org).
 
-## [Unreleased]
+## [0.2.0] - 2026-12-31
 
 ### Added
+- README tables that show what each package needs.
 - `deps --package` and `deps --skill`: check only what your choice needs.
 - Installation as Claude Code plugins, one per package: `/plugin install yunvari-web --marketplace YunvariLabs/yunvari-agent-skills`.
 
