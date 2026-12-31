@@ -51,6 +51,17 @@ Windows betiği engellerse bir kez şöyle başlat: `powershell -ExecutionPolicy
 ```
 ./install.ps1 --agent codex --package mobile --project ../uygulamam
 ```
+**Yalnız gerekeni kur**
+
+| Ne yapıyorsun? | Skill'ler | Ek gereksinimi gör |
+|---|---|---|
+| Video | `--package video` | `./yas.ps1 deps --package video`: FFmpeg, Python paketleri, Node.js |
+| Mobil uygulama | `--package mobile` | `./yas.ps1 deps --package mobile`: Python; Flutter ve Android araçlarına dokunulmaz |
+| Web | `--package web` | `./yas.ps1 deps --package web`: Python, Git |
+| Hepsi için genel | `--package common` | `./yas.ps1 deps --package common`: Git, Python, Node.js |
+
+Birleştirebilir (`--package mobile,web`) veya tek skill seçebilirsin (`--skill web-security`). Seçmediğin hiçbir şey kurulmaz; `deps` yalnız eksikleri gösterir.
+
 Paketler: `common`, `video`, `mobile`, `web`, `all`. `--agent all`, bilgisayarda bulunan bütün araçlar demektir. Kurulumdan sonra aracı yeniden başlat.
 
 Kurulum aracı önce ne yapacağını gösterir, sorar, yedek alır, kopyayı doğrular ve geri alabilir. Senin yazdığın veya değiştirdiğin bir skill'i `--force` demedikçe ezmez. Ayrıntı: [kurulum rehberi](docs/tr/kurulum.md).

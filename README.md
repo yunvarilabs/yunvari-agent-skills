@@ -57,6 +57,17 @@ If Windows blocks the script, start it once with `powershell -ExecutionPolicy By
 ```
 ./install.sh --agent codex --package mobile --project ../my-app
 ```
+**Install only what you need**
+
+| You make | Skills | What else they need |
+|---|---|---|
+| Videos | `--package video` | `./yas.sh deps --package video`: FFmpeg, Python packages, Node.js |
+| Mobile apps | `--package mobile` | `./yas.sh deps --package mobile`: Python; your Flutter or Android tools stay as they are |
+| Websites | `--package web` | `./yas.sh deps --package web`: Python, Git |
+| Anything | `--package common` | `./yas.sh deps --package common`: Git, Python, Node.js |
+
+Combine them (`--package mobile,web`) or take single skills (`--skill web-security`). Nothing outside your choice is installed; `deps` only reports what is missing.
+
 Packages: `common`, `video`, `mobile`, `web`, `all`. `--agent all` means every agent found on this computer. Restart the agent afterwards.
 
 The installer shows its plan, asks, makes a backup, verifies the copied files and can undo everything. It never replaces a skill that you made or changed, unless you add `--force`. Details: [installation guide](docs/en/installation.md).

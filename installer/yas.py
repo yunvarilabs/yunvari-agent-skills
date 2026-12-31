@@ -400,7 +400,7 @@ def needed_tools(lib, names):
 
 
 def cmd_deps(lib, o):
-    names = {n for t in load_state()["targets"].values() for n in t["skills"] if n in lib.skills} or set(lib.skills)
+    names = lib.pick(split(o.package), split(o.skill)) or {n for t in load_state()["targets"].values() for n in t["skills"] if n in lib.skills} or set(lib.skills)
     need, col = needed_tools(lib, names), {"Windows": 1, "Darwin": 2}.get(platform.system(), 3)
     if o.install:
         packs = [p for p in need if p in PY and (p != "faster-whisper" or o.whisper)]
@@ -687,6 +687,8 @@ def parser():
     add("list")
     add("export").add_argument("--out", required=True)
     q = add("deps")
+    q.add_argument("--package", action="append", help="only what these packages need (default: what is installed)")
+    q.add_argument("--skill", action="append", help="only what these skills need")
     q.add_argument("--install", action="store_true", help="prepare the Python packages in a separate environment")
     q.add_argument("--whisper", action="store_true", help="include faster-whisper")
     q = add("restore", "force", "link")

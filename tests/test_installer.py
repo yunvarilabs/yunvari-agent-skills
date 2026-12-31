@@ -163,6 +163,14 @@ class Installer(unittest.TestCase):
         subprocess.run([sys.executable, "-m", "venv", "--without-pip", str(venv)], check=True)      # empty on purpose
         self.assertIn("MISSING numpy", self.run_("deps", code=1))
 
+    def test_deps_only_for_the_chosen_package(self):
+        def names(*a):
+            r = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "installer/yas.py"), "deps", *a], capture_output=True, text=True, encoding="utf-8", env={**os.environ, "YAS_HOME": str(self.home)})
+            return {x.split()[1] for x in r.stdout.splitlines() if x.startswith("  ")}
+        self.assertLessEqual({"ffmpeg", "numpy", "opencv"}, names("--package", "video"))
+        self.assertFalse({"ffmpeg", "numpy", "opencv", "pillow", "faster-whisper"} & names("--package", "mobile,web"))
+        self.assertEqual({"git"}, names("--skill", "git-workflow"))
+
     def test_link_mode(self):
         self.install("--link", agent="claude-code,codex")
         self.assertTrue((self.agents / "reviewing-code/SKILL.md").exists())

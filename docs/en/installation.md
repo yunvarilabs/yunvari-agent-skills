@@ -41,7 +41,8 @@ The folders and their sources are in [`adapters/platforms.json`](../../adapters/
 ## Python packages for the video skills
 
 ```
-./yas.sh deps                       # what is missing?
+./yas.sh deps                       # what is missing for the installed skills?
+./yas.sh deps --package mobile,web  # only for these packages; --skill NAME works too
 ./yas.sh deps --install             # NumPy, OpenCV, Pillow in ~/.yunvari-agent-skills/venv
 ./yas.sh deps --install --whisper   # also faster-whisper
 ```

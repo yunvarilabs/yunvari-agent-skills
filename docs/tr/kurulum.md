@@ -41,7 +41,8 @@ Bütün komutların Windows için `AD.ps1`, Linux ve macOS için `AD.sh` hâli v
 ## Video skill'leri için ek paketler
 
 ```
-./yas.ps1 deps                       # ne eksik?
+./yas.ps1 deps                       # kurulu skill'ler için ne eksik?
+./yas.ps1 deps --package mobile,web  # yalnız bu paketler için; --skill AD da olur
 ./yas.ps1 deps --install             # ayrı bir Python ortamına kurar
 ./yas.ps1 deps --install --whisper   # konuşma çözümleme dahil
 ```
