@@ -12,7 +12,7 @@
 
 <p align="center">English · <a href="README.tr.md">Türkçe</a></p>
 
-**53 free, ready-to-use skills** that teach your AI coding agent how to do real work: edit video with FFmpeg, build and release Flutter and Android apps, write Laravel, React and MySQL code, review pull requests, find bugs and fix security problems. Open source, no paid API, scripts tested on Windows, Linux and macOS.
+**Free, ready-to-use skills** that teach your AI coding agent how to do real work: edit video with FFmpeg, build and release Flutter and Android apps, write Laravel, React and MySQL code, review pull requests, find bugs and fix security problems. Open source, no paid API, scripts tested on Windows, Linux and macOS.
 
 [Install](#quick-start) · [All skills](#skills) · [Compatibility](#compatibility) · [Contribute](#contributing)
 

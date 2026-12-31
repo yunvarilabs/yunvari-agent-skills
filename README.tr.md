@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md">English</a> · Türkçe</p>
 
-Yapay zekâ aracına gerçek iş yapmayı öğreten **53 ücretsiz, hazır skill**: FFmpeg ile video düzenleme, Flutter ve Android uygulaması geliştirip yayımlama, Laravel, React ve MySQL, kod inceleme, hata bulma ve güvenlik. Açık kaynak, ücretli API istemez; Windows, Linux ve macOS'ta test edilmiş betikler.
+Yapay zekâ aracına gerçek iş yapmayı öğreten **ücretsiz, hazır skill'ler**: FFmpeg ile video düzenleme, Flutter ve Android uygulaması geliştirip yayımlama, Laravel, React ve MySQL, kod inceleme, hata bulma ve güvenlik. Açık kaynak, ücretli API istemez; Windows, Linux ve macOS'ta test edilmiş betikler.
 
 [Kur](#hızlı-kurulum) · [Bütün skill'ler](#skill-listesi) · [Katkı ver](#katkı)
 
